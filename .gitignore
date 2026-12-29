@@ -9,6 +9,9 @@ dist-ssr
 # Cloudflare Wrangler
 .wrangler
 
+# Raw photo uploads
+new-art
+
 # Logs
 npm-debug.log*
 yarn-debug.log*

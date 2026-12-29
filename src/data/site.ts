@@ -74,10 +74,10 @@ export const processEntries: ProcessEntry[] = [
   },
   {
     id: 'ink-on-shaped-foam',
-    title: 'Freehand Ink on Shaped Foam',
+    title: 'Hand-Painting Kōlea on Cobalt Board',
     discipline: 'Surfboard Studio',
     caption:
-      'Working directly on freshly sanded polyurethane blanks before lamination. Once the ink meets the foam, every stroke stays permanent beneath the glass.',
+      'Working directly across a deep cobalt surfboard deck with a wooden palette and fine acrylic brushwork—building each coastal shorebird layer by layer.',
     poster: '/art/process-surfboard.jpg',
     // videoSrc: '/video/surfboard-ink-loop.mp4',
   },
