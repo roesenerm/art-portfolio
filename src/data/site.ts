@@ -35,8 +35,8 @@ export const siteConfig = {
   formEndpoint: 'https://formspree.io/f/YOUR_FORM_ID',
   portrait: {
     image: '/art/studio-portrait.jpg',
-    alt: 'Matthew Roesener in his coastal studio',
-    caption: 'Studio portrait, 2026',
+    alt: 'Portrait of Matthew Roesener',
+    caption: 'Matthew Roesener — Oʻahu, Hawaiʻi',
   },
   bio: [
     'Matthew Roesener is a contemporary visual artist working across oil and mixed-media painting, custom surfboard art, and hand-cut multi-layer stencils. Rooted in coastal light, ocean movement, and quiet material restraint, his practice explores the point where functional craft meets fine art.',
