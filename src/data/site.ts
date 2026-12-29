@@ -24,7 +24,7 @@ export interface SocialLink {
 
 export const siteConfig = {
   artistName: 'Matthew Roesener',
-  domain: 'matthewroesener.com',
+  domain: 'matthewwilliamroesener.com',
   email: 'hello@matthewroesener.com',
   location: 'Coastal Studio — Original Works, Custom Surfboards & Editions',
   /**

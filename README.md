@@ -1,6 +1,6 @@
 # Matthew Roesener — Fine Art Portfolio
 
-A static, gallery-first portfolio website for **Matthew Roesener** (`matthewroesener.com`), built with **React**, **TypeScript**, **Vite**, and **Tailwind CSS**.
+A static, gallery-first portfolio website for **Matthew Roesener** (`matthewwilliamroesener.com`), built with **React**, **TypeScript**, **Vite**, and **Tailwind CSS**.
 
 No backend or database is required—the production `dist/` output deploys cleanly to Cloudflare Pages, Netlify, or Vercel.
 
@@ -74,7 +74,7 @@ Because the site is 100% static, any static host works out of the box:
 ### Cloudflare Pages
 1. Connect your Git repository in the Cloudflare dashboard under **Workers & Pages → Create → Pages**.
 2. Set **Framework preset** to `Vite`, **Build command** to `npm run build`, and **Build output directory** to `dist`.
-3. Attach your custom domain `matthewroesener.com`.
+3. Attach your custom domain `matthewwilliamroesener.com`.
 
 ### Netlify
 1. Import the repository at [app.netlify.com](https://app.netlify.com) (or drag-and-drop the `dist/` folder directly).
