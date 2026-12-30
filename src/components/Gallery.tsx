@@ -81,7 +81,7 @@ export function Gallery({
       All: artworks.length,
       Paintings: 0,
       'Surfboard Art': 0,
-      Stencils: 0,
+      Drawings: 0,
     };
     for (const piece of artworks) {
       map[piece.category] += 1;

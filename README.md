@@ -34,7 +34,7 @@ All artworks are managed in a single file: **`src/data/artworks.ts`**.
 {
   id: 'morning-glass-no-1',
   title: 'Morning Glass No. 1',
-  category: 'Paintings', // 'Paintings' | 'Surfboard Art' | 'Stencils'
+  category: 'Paintings', // 'Paintings' | 'Surfboard Art' | 'Drawings'
   medium: 'Oil and cold wax on linen',
   dimensions: '36 × 48 in',
   year: 2026,
@@ -44,7 +44,7 @@ All artworks are managed in a single file: **`src/data/artworks.ts`**.
 },
 ```
 
-> **Note:** The seeded files in `public/art/` are placeholder images so you can preview the layout right away. Replace them with your own photography and update `src/data/artworks.ts` and `src/data/site.ts`.
+> **Note:** Keep artwork images optimized inside `public/art/` and register each piece in `src/data/artworks.ts` (and studio process highlights in `src/data/site.ts`).
 
 ---
 

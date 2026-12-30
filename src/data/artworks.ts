@@ -1,4 +1,4 @@
-export type ArtworkCategory = 'Paintings' | 'Surfboard Art' | 'Stencils';
+export type ArtworkCategory = 'Paintings' | 'Surfboard Art' | 'Drawings';
 export type ArtworkStatus = 'Available' | 'Sold' | 'NFS';
 
 export interface Artwork {
@@ -17,7 +17,7 @@ export const ARTWORK_CATEGORIES: readonly ('All' | ArtworkCategory)[] = [
   'All',
   'Paintings',
   'Surfboard Art',
-  'Stencils',
+  'Drawings',
 ] as const;
 
 /**
@@ -54,28 +54,16 @@ export const artworks: Artwork[] = [
       'Birds of paradise, red ginger blossoms, and layered coastal palm fronds painted across a bright off-white board.',
   },
   {
-    id: 'salt-wall-no-2',
-    title: 'Salt Wall No. 2',
-    category: 'Stencils',
-    medium: 'Four-layer hand-cut stencil and aerosol pigment on cotton rag',
-    dimensions: '24 × 30 in',
-    year: 2025,
-    image: '/art/salt-wall-stencil.jpg',
-    status: 'Available',
-    description:
-      'Cut from archival mylar and dusted in restrained passes of charcoal, slate gray, and sand ochre to preserve soft atmospheric overspray.',
-  },
-  {
-    id: 'duck-dive-study',
-    title: 'Duck Dive',
-    category: 'Paintings',
-    medium: 'Ink and colored pencil on archival paper, framed',
+    id: 'surfer-form-study',
+    title: 'Surfer Study — Form to Line',
+    category: 'Drawings',
+    medium: 'Pen and ink on archival paper, framed',
     dimensions: 'Framed original',
     year: 2026,
-    image: '/art/dusk-over-bluffs.jpg',
+    image: '/art/surfer-form-study.jpg',
     status: 'Available',
     description:
-      'Signed figurative surf drawing capturing the poised moment of paddling into a steep, luminous turquoise swell.',
+      'Signed three-stage figurative study moving from detailed ink cross-hatching to simplified contours and minimal geometric line abstraction.',
   },
   {
     id: 'cobalt-plumeria-board',
@@ -90,16 +78,28 @@ export const artworks: Artwork[] = [
       'Deep cobalt blue deck layered with shadow palm fronds, a crisp white center stringer stripe, and hand-painted plumeria blossoms.',
   },
   {
-    id: 'tidal-erosion-study',
-    title: 'Tidal Erosion Study',
-    category: 'Stencils',
-    medium: 'Multi-layer hand-cut mylar stencil and matte acrylic on archival paper',
-    dimensions: '22 × 28 in',
-    year: 2025,
-    image: '/art/tidal-erosion-stencil.jpg',
-    status: 'Sold',
+    id: 'duck-dive-study',
+    title: 'Duck Dive',
+    category: 'Drawings',
+    medium: 'Ink and colored pencil on archival paper, framed',
+    dimensions: 'Framed original',
+    year: 2026,
+    image: '/art/dusk-over-bluffs.jpg',
+    status: 'Available',
     description:
-      'Topographic tide contours distilled into four interlocking hand-cut layers, shifting from cool stone gray into weathered rust sienna.',
+      'Signed figurative surf drawing capturing the poised moment of paddling into a steep, luminous turquoise swell.',
+  },
+  {
+    id: 'coral-roof-palms',
+    title: 'Coral Roof & Palms',
+    category: 'Paintings',
+    medium: 'Acrylic on canvas, framed in hardwood',
+    dimensions: 'Framed original',
+    year: 2026,
+    image: '/art/palm-cottage-painting.jpg',
+    status: 'Available',
+    description:
+      'Sunlit study of a golden coastal bungalow with coral-pink roofs, deep cobalt and teal palm trunks, and vibrant tropical garden blooms under an island sky.',
   },
   {
     id: 'moonrise-swell-installation',
@@ -114,6 +114,18 @@ export const artworks: Artwork[] = [
       'Interior architectural view of the Moonrise & Swell longboard framed beneath tropical palms and natural coastal light.',
   },
   {
+    id: 'kolea-cobalt-board',
+    title: 'Kōlea — Cobalt Surfboard',
+    category: 'Surfboard Art',
+    medium: 'Hand-painted acrylic on surfboard',
+    dimensions: 'Custom surfboard',
+    year: 2026,
+    image: '/art/kolea-surfboard.jpg',
+    status: 'Available',
+    description:
+      'Close-up study of hand-painted Pacific golden plovers (kōlea) with finely speckled ochre, ivory, and charcoal plumage across a deep cobalt blue deck.',
+  },
+  {
     id: 'moonrise-swell-longboard',
     title: 'Moonrise & Swell Longboard',
     category: 'Surfboard Art',
@@ -124,17 +136,5 @@ export const artworks: Artwork[] = [
     status: 'Available',
     description:
       'Full-length custom longboard transitioning from a starlit crescent moon and vivid sunset sky to a curling turquoise wave and hand-painted sea life below.',
-  },
-  {
-    id: 'coastal-grid-07',
-    title: 'Coastal Grid 07',
-    category: 'Stencils',
-    medium: 'Hand-cut stencil, graphite, and matte aerosol on birch panel',
-    dimensions: '24 × 24 in',
-    year: 2024,
-    image: '/art/coastal-grid-stencil.jpg',
-    status: 'Available',
-    description:
-      'Architectural horizon grids overlaid with halftone mist and hand-drawn graphite intervals on sanded birch.',
   },
 ];

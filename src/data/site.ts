@@ -26,7 +26,7 @@ export const siteConfig = {
   artistName: 'Matthew Roesener',
   domain: 'matthewwilliamroesener.com',
   email: 'hello@matthewroesener.com',
-  location: 'Coastal Studio — Original Works, Custom Surfboards & Editions',
+  location: 'Oʻahu, Hawaiʻi — Original Paintings, Custom Surfboard Art & Drawings',
   /**
    * Contact form endpoint.
    * Replace `YOUR_FORM_ID` with your Formspree form ID (https://formspree.io),
@@ -39,14 +39,14 @@ export const siteConfig = {
     caption: 'Matthew Roesener — Oʻahu, Hawaiʻi',
   },
   bio: [
-    'Matthew Roesener is a contemporary visual artist working across oil and mixed-media painting, custom surfboard art, and hand-cut multi-layer stencils. Rooted in coastal light, ocean movement, and quiet material restraint, his practice explores the point where functional craft meets fine art.',
-    'Each work begins with slow observation—studying shifting tides, weathered limestone bluffs, and the raw geometry of water—before translating those impressions onto Belgian linen, hand-shaped foam blanks, and archival cotton paper.',
-    'Whether working with cold wax and mineral pigments, freehand India ink sealed beneath fiberglass, or precision-cut mylar stencils, the goal remains constant: let surface, line, and negative space speak without excess.',
+    'Matthew Roesener is a contemporary visual artist based on Oʻahu, Hawaiʻi, working across acrylic painting, hand-painted custom surfboard art, and pen-and-ink drawings on archival paper. Rooted in island light, ocean movement, and coastal flora and wildlife, his practice explores the point where functional surf craft meets fine art.',
+    'Each work begins with close observation—studying shifting swells, tropical botanicals, native shorebirds, and the quiet geometry of island architecture—before translating those studies onto stretched canvas, shaped surfboards, and cotton paper.',
+    'Whether layering saturated acrylics across a full-length longboard, mixing sunlit coastal palettes for framed paintings, or distilling a surfer in motion down to crisp ink linework, the aim stays constant: honor color, gesture, and craft without excess.',
   ],
   practiceNotes: [
-    { label: 'Disciplines', value: 'Oil & Mixed Media, Surfboard Art, Hand-Cut Stencils' },
-    { label: 'Commissions', value: 'Select paintings & custom shaped boards available by inquiry' },
-    { label: 'Studio Visits', value: 'By appointment' },
+    { label: 'Disciplines', value: 'Acrylic Paintings, Custom Surfboard Art, Ink Drawings' },
+    { label: 'Commissions', value: 'Select paintings & custom hand-painted boards available by inquiry' },
+    { label: 'Studio Visits', value: 'By appointment — Oʻahu, Hawaiʻi' },
   ],
   socialLinks: [
     {
@@ -64,30 +64,30 @@ export const siteConfig = {
 
 export const processEntries: ProcessEntry[] = [
   {
-    id: 'cold-wax-layering',
-    title: 'Oil & Cold Wax Layering',
-    discipline: 'Painting Session',
-    caption:
-      'Building mineral glazes on raw Belgian linen with a wide steel palette knife—adding, waiting, and scraping back until an atmospheric horizon settles.',
-    poster: '/art/process-painting.jpg',
-    // videoSrc: '/video/oil-layering-loop.mp4',
-  },
-  {
     id: 'ink-on-shaped-foam',
     title: 'Hand-Painting Kōlea on Cobalt Board',
     discipline: 'Surfboard Studio',
     caption:
-      'Working directly across a deep cobalt surfboard deck with a wooden palette and fine acrylic brushwork—building each coastal shorebird layer by layer.',
+      'Working directly across a deep cobalt surfboard deck with a seasoned wooden palette and fine acrylic brushwork—building each coastal shorebird layer by layer.',
     poster: '/art/process-surfboard.jpg',
     // videoSrc: '/video/surfboard-ink-loop.mp4',
   },
   {
-    id: 'hand-cutting-mylar',
-    title: 'Cutting Multi-Layer Stencils',
-    discipline: 'Stencil Practice',
+    id: 'studio-floor-boards',
+    title: 'Works in Progress — Studio Floor',
+    discipline: 'Coastal Studio',
     caption:
-      'Translating field sketches into three- and four-layer hand-cut mylar templates—balancing razor-crisp edges against soft, misted aerosol transitions.',
-    poster: '/art/process-stencil.jpg',
+      'Active works laid out across the studio floor—the hand-painted Kōlea board curing alongside finished Cobalt Plumeria surfboard art, pigments, and framed surf studies.',
+    poster: '/art/process-studio.jpg',
+    // videoSrc: '/video/studio-floor-loop.mp4',
+  },
+  {
+    id: 'form-to-line-study',
+    title: 'Distilling Gesture to Pure Line',
+    discipline: 'Drawing Practice',
+    caption:
+      'Progressive pen-and-ink studies on archival paper—breaking a fully cross-hatched surfer in motion down into angular contours and minimal geometric line work.',
+    poster: '/art/process-drawing.jpg',
     // embedUrl: 'https://player.vimeo.com/video/YOUR_VIDEO_ID?autoplay=1&title=0&byline=0&portrait=0',
   },
 ];

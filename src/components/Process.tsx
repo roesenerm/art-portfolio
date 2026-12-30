@@ -126,9 +126,9 @@ export function Process() {
           Process
         </h2>
         <p className="mt-4 text-sm sm:text-[15px] leading-[1.75] text-ink-muted">
-          Notes and studies from the studio—layering mineral pigments on linen,
-          freehand ink work on shaped surfboards, and hand-cutting multi-layer
-          stencils.
+          Notes and studies from the studio—mixing coastal palettes, hand-painting
+          custom surfboards, and distilling surf movement into crisp pen-and-ink
+          line studies.
         </p>
       </div>
 
